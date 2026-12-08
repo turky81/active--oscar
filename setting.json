@@ -1,2 +1,23 @@
-
-مسا مسا ابو شادى يا عسل
+{
+  "version": 1,
+  "protocols": {
+    "cobra": {
+      "name": "OSCAR-PRO",
+      "url": "https://vpn-apk.xyz/cobra/pro/v1"
+    },
+    "ceme": {
+      "name": "7-PRO",
+      "url": "https://vpn-apk-8k.xyz/ceme/pro/v1"
+    },
+    "showsat": {
+      "name": "SHOWSAT-UTV",
+      "url": "https://vpn-apk-8k.xyz/showsat/pro/v1"
+    }
+  },
+  "xtream": {
+    "primary_url": "http://xtreamutv.org:9000",
+    "backup_urls": [],
+    "allow_http": true,
+    "allow_https": true
+  }
+}
